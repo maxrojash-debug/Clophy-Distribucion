@@ -1,11 +1,11 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.47.0",
-  "versionCode": 47,
+  "version": "0.48.0",
+  "versionCode": 48,
   "releaseDate": "2026-12-28",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.47.0/CLOPHY-Drive-Beta-47.apk",
-  "sha256": "1bf94eb940060a2b6121ec0da5a9045448b2fb9829bffd79fd482ad53a9af211",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.48.0/CLOPHY-Drive-Beta-48.apk",
+  "sha256": "ef3f1f387e946acd88fbaae77ef19633506f66287d520e502b6f532d99cc22fd",
   "releaseNotes": [
     "Detección visual especializada",
     "Compatibilidad ARM64 y ARM32",
