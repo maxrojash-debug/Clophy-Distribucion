@@ -1,16 +1,17 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.55.0",
-  "versionCode": 55,
+  "version": "0.56.0",
+  "versionCode": 56,
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.55.0/CLOPHY-Drive-Beta-55.apk",
-  "sha256": "bd3e2ffb5d3271f5512413adb6a26a83b4cc27d7f71b8dffdd3289083e03979a",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.56.0/CLOPHY-Drive-Beta-56.apk",
+  "sha256": "645ceca665128f153870f9c356631054e0fa4f6772d1742b0941f9a87e75fe3a",
   "releaseNotes": [
-    "Modo nocturno: exposición del sensor reducida para controlar el deslumbramiento de faros y semáforos",
-    "Nuevo filtrado espacial sensible a bordes para reducir ruido sin difuminar contornos",
-    "Compresión de altas luces para reducir halos y destellos manteniendo el color de las luces",
-    "El procesamiento nocturno se aplica tanto al análisis en primer plano como al servicio de cámara en segundo plano",
-    "El perfil diurno y los motores de detección no se modifican"
+    "Incluye el procesamiento nocturno de Beta 54: reducción de ruido y control de altas luces en primer plano y segundo plano",
+    "Seguimiento temporal de señales ALTO y semáforos para tolerar pérdidas breves de detección",
+    "Reconocimiento OCR de ALTO con ventana de confirmación ampliada y alerta de detención e intersección",
+    "Umbrales conservadores del detector especializado para reducir falsos positivos de semáforos y señales",
+    "Reconocimiento de luz roja, amarilla o verde cuando la imagen ofrece evidencia suficiente",
+    "Alertas de semáforo confirmadas con mayor rigor para evitar confusiones con luces y señales"
   ]
 }
