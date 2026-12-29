@@ -1,15 +1,15 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.61.0",
-  "versionCode": 61,
+  "version": "0.62.0",
+  "versionCode": 62,
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.61.0/CLOPHY-Drive-Beta-61.apk",
-  "sha256": "451aa7b78a8a397ed4e30f6ac012ab7f48a29ee9a76850a710393ac86984fef5",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.62.0/CLOPHY-Drive-Beta-62.apk",
+  "sha256": "ede36859eae2ec560c168008fe3f6dfa600eacebc68e972d5433b9aeb497d881",
   "releaseNotes": [
-    "Refuerza geometría nocturna para descartar luces de vehículos y rótulos luminosos",
-    "Conserva clasificación roja, amarilla o verde y emite aviso auditivo al confirmar el semáforo",
-    "Indicador GPS fijo con animación y colores por estado; odómetro local conserva distancia durante pérdida de señal",
-    "La percepción de cámara funciona localmente sin Internet; los servicios online vuelven a estar disponibles al recuperar conectividad"
+    "Mantiene intacta la percepción local de cámara y GPS sin depender de Internet",
+    "Detecta cambios de conectividad validada y actualiza el estado de red automáticamente",
+    "Conserva resultados POI en caché local y recupera las búsquedas al volver Internet",
+    "Los viajes, combustible, odómetro y percepción local siguen disponibles sin Internet; consultas POI y rutas se reintentan al recuperar conectividad"
   ]
 }
