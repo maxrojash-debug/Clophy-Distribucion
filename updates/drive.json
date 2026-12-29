@@ -1,15 +1,15 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.67.0",
-  "versionCode": 67,
+  "version": "0.70.0",
+  "versionCode": 70,
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.67.0/CLOPHY-Drive-Beta-67.apk",
-  "sha256": "1e865cdf67af6eea61f9d6406236c09c0a94955ecf650e0163888e1ac946ddb1",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.70.0/CLOPHY-Drive-Beta-70.apk",
+  "sha256": "97cf107ccdead0d28894c1c9fb957c86bd4a515ca029d1561ddbe2b4ecf1a031",
   "releaseNotes": [
-    "TRIP reorganizado como centro de información y estadísticas del vehículo",
-    "Odómetro y distancia de sesión TRIP comparten incrementos GPS aceptados por DRIVE",
-    "Se conserva filtrado GPS para rechazar saltos, ruido y posiciones imprecisas",
-    "TRIP mantiene estadísticas, velocidad y duración usando los mismos puntos GPS validados"
+    "Activación por palabra DRIVE con escucha silenciosa mediante Vosk offline en español",
+    "El interruptor Asistente de voz en Ajustes controla el inicio y la detención del servicio de micrófono",
+    "Servicio de micrófono en primer plano con notificación silenciosa y permisos Android correspondientes",
+    "Pendiente validar en uso real la continuidad de escucha, consumo y compatibilidad según versión de Android"
   ]
 }
