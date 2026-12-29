@@ -5,7 +5,7 @@
   "versionCode": 60,
   "releaseDate": "2026-12-29",
   "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.60.0/CLOPHY-Drive-Beta-60.apk",
-  "sha256": "e0c363238dc2030b2de639b2bd31d5740e924e4c7af4d7bb873c5c263e61806c",
+  "sha256": "e6cc769b43717f9a71a6db7c06527d7824f212bc1351409e616d592b7457cfc3",
   "releaseNotes": [
     "Mayor sensibilidad nocturna para recuperar semáforos reales a distancia, manteniendo validación geométrica para reducir falsas detecciones",
     "Filtro nocturno menos restrictivo para semáforos con una sola luz visible",
