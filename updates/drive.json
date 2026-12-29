@@ -1,14 +1,15 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.63.0",
-  "versionCode": 63,
+  "version": "0.64.0",
+  "versionCode": 64,
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.63.0/CLOPHY-Drive-Beta-63.apk",
-  "sha256": "2fe6d965964e774552ed5e5459ba916d7a7c50e3fb9c23229fab1b6508ba62b8",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.64.0/CLOPHY-Drive-Beta-64.apk",
+  "sha256": "6c8c81de6c8070bafe3d21ae30535e5ec7c815395ff4a7b4e60a3f8e646fa74e",
   "releaseNotes": [
-    "Protege la sesión ONNX Runtime contra cierres concurrentes durante inferencias",
-    "Serializa el cierre con el procesamiento del detector especializado de señales y semáforos",
-    "Las llamadas posteriores al cierre se ignoran de forma segura"
+    "Agrega la quinta sección SISTEMAS conservando el diseño de navegación de cabina",
+    "Panel de percepción con seis fichas animadas y acabado biselado",
+    "Vistas individuales con configuración, estado y diagnóstico transparente",
+    "Servicios generales muestran disponibilidad sin inventar telemetría"
   ]
 }
