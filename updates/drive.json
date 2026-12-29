@@ -7,8 +7,10 @@
   "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.50.0/CLOPHY-Drive-Beta-50.apk",
   "sha256": "10696a9cfd4a5ef0791a464b5fd34b68c09a2b6cea6e96995f5a80b5a9511e97",
   "releaseNotes": [
-    "Visión vial en segundo plano mientras se usa Waze",
-    "Detección local de vehículos, motocicletas, señales y semáforos",
-    "Alertas por voz"
+    "Control de exposición real para VISIÓN NOCHE y compresión de altas luces en el análisis",
+    "Visión vial local en segundo plano, sujeta a permisos y restricciones de Android",
+    "Acumulación GPS ajustada para desplazamientos lentos y tráfico intermitente",
+    "Rearmado de alertas OCR ALTO para evitar repeticiones mientras la señal permanece visible",
+    "Waze se abre como navegador externo; no se incluye telemetría de Waze"
   ]
 }
