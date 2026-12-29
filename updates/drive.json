@@ -1,16 +1,16 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.50.0",
-  "versionCode": 50,
+  "version": "0.51.0",
+  "versionCode": 51,
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.50.0/CLOPHY-Drive-Beta-50.apk",
-  "sha256": "10696a9cfd4a5ef0791a464b5fd34b68c09a2b6cea6e96995f5a80b5a9511e97",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.51.0/CLOPHY-Drive-Beta-51.apk",
+  "sha256": "30e9180668b04fa433a6fb735a7b895da9c0941567190beb0bfd4ef0f92200e5",
   "releaseNotes": [
-    "Control de exposición real para VISIÓN NOCHE y compresión de altas luces en el análisis",
-    "Visión vial local en segundo plano, sujeta a permisos y restricciones de Android",
-    "Acumulación GPS ajustada para desplazamientos lentos y tráfico intermitente",
-    "Rearmado de alertas OCR ALTO para evitar repeticiones mientras la señal permanece visible",
-    "Waze se abre como navegador externo; no se incluye telemetría de Waze"
+    "Odómetro persistente ante cortes GPS y recuperación segura del anclaje de distancia",
+    "Respuesta más rápida del velocímetro al confirmar detención",
+    "Recuperación GPS sin borrar el acumulado de kilómetros",
+    "Menos repeticiones de alertas del mismo vehículo y semáforo",
+    "OCR de señales con muestreo más frecuente para intentar anticipar ALTO; precisión depende de la visibilidad"
   ]
 }
