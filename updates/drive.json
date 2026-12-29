@@ -5,12 +5,13 @@
   "versionCode": 55,
   "releaseDate": "2026-12-29",
   "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.55.0/CLOPHY-Drive-Beta-55.apk",
-  "sha256": "60bc5a786881d1d63f91c2ab963be76abab8275b61af68eb391d2588a81036d6",
+  "sha256": "bd3e2ffb5d3271f5512413adb6a26a83b4cc27d7f71b8dffdd3289083e03979a",
   "releaseNotes": [
-    "Modo nocturno: exposición del sensor reducida para controlar el deslumbramiento de faros y semáforos",
-    "Nuevo filtrado espacial sensible a bordes para reducir ruido sin difuminar contornos",
-    "Compresión de altas luces para reducir halos y destellos manteniendo el color de las luces",
-    "El procesamiento nocturno se aplica tanto al análisis en primer plano como al servicio de cámara en segundo plano",
-    "El perfil diurno y los motores de detección no se modifican"
+    "Incluye el procesamiento nocturno de Beta 54: reducción de ruido y control de altas luces en primer plano y segundo plano",
+    "Seguimiento temporal de señales ALTO y semáforos para tolerar pérdidas breves de detección",
+    "Reconocimiento OCR de ALTO con ventana de confirmación ampliada y alerta de detención e intersección",
+    "Mayor sensibilidad del detector especializado para semáforos y señales a distancia",
+    "Reconocimiento de luz roja, amarilla o verde cuando la imagen ofrece evidencia suficiente",
+    "Alerta anticipada: Semáforo adelante; comunica el color cuando se confirma"
   ]
 }
