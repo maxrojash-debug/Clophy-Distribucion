@@ -1,11 +1,11 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.51.0",
-  "versionCode": 51,
+  "version": "0.52.0",
+  "versionCode": 52,
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.51.0/CLOPHY-Drive-Beta-51.apk",
-  "sha256": "30e9180668b04fa433a6fb735a7b895da9c0941567190beb0bfd4ef0f92200e5",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.52.0/CLOPHY-Drive-Beta-52.apk",
+  "sha256": "a986e5ae7628c4fe6d97d567682ca20910486c40f9fd8ce1ab4690fb470e66fd",
   "releaseNotes": [
     "Odómetro persistente ante cortes GPS y recuperación segura del anclaje de distancia",
     "Respuesta más rápida del velocímetro al confirmar detención",
