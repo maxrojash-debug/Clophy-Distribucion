@@ -7,9 +7,9 @@
   "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.73.0/CLOPHY-Drive-Beta-73.apk",
   "sha256": "4ac5ead95694a5787ed50d719047774647ab510243a44ee9f21a37c0f61846e4",
   "releaseNotes": [
-    "Vista previa real de CameraX en el Laboratorio de Cámara para calibrar con imagen en vivo",
-    "Se conecta PreviewView al controlador CameraX junto al análisis de imagen procesada",
-    "Se muestra la versión real del APK en el indicador inferior del cockpit",
-    "Se conserva la firma estable, la detección vial y la arquitectura ARM64/ARM32"
+    "Seguimiento de movimiento mejorado y menor persistencia de recuadros fantasma",
+    "Confirmación de semáforos basada en geometría y color de luz para reducir falsos positivos",
+    "Lectura OCR separada de ALTO pintado en la calzada, con control independiente",
+    "Se conservan los sistemas existentes, la firma estable y compatibilidad ARM64/ARM32"
   ]
 }
