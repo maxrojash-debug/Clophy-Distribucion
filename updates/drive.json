@@ -5,7 +5,7 @@
   "versionCode": 54,
   "releaseDate": "2026-12-29",
   "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.54.0/CLOPHY-Drive-Beta-54.apk",
-  "sha256": "9ad93c2c717afa9444fce509962735f397bbacc8be6230a9d6617d0efc52cd0a",
+  "sha256": "93a44c3b60f17b5f7078aa5c2a0e58f3e9a4cbc7cbca8fd732128af0314cebb6",
   "releaseNotes": [
     "Modo nocturno: exposición del sensor reducida para controlar el deslumbramiento de faros y semáforos",
     "Nuevo filtrado espacial sensible a bordes para reducir ruido sin difuminar contornos",
