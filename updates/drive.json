@@ -1,15 +1,15 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.60.0",
-  "versionCode": 60,
+  "version": "0.61.0",
+  "versionCode": 61,
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.60.0/CLOPHY-Drive-Beta-60.apk",
-  "sha256": "da1f11f0522c6973c1b12a1791533ad373147aba05f16e8de435186daea41359",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.61.0/CLOPHY-Drive-Beta-61.apk",
+  "sha256": "451aa7b78a8a397ed4e30f6ac012ab7f48a29ee9a76850a710393ac86984fef5",
   "releaseNotes": [
-    "Recupera detecciones nocturnas con validación geométrica y reduce falsos positivos de rótulos luminosos",
-    "Clasificación de luz roja, amarilla o verde cuando la imagen ofrece evidencia suficiente",
-    "Mayor tolerancia a interrupciones breves de GPS sin reiniciar la distancia acumulada",
-    "APK reducido al empaquetar solo ABI arm64; se conservan funciones y modelos de visión"
+    "Refuerza geometría nocturna para descartar luces de vehículos y rótulos luminosos",
+    "Conserva clasificación roja, amarilla o verde y emite aviso auditivo al confirmar el semáforo",
+    "Indicador GPS fijo con animación y colores por estado; odómetro local conserva distancia durante pérdida de señal",
+    "La percepción de cámara funciona localmente sin Internet; los servicios online vuelven a estar disponibles al recuperar conectividad"
   ]
 }
