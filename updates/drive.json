@@ -1,15 +1,15 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.70.0",
-  "versionCode": 70,
+  "version": "0.71.0",
+  "versionCode": 71,
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.70.0/CLOPHY-Drive-Beta-70.apk",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.71.0/CLOPHY-Drive-Beta-71.apk",
   "sha256": "3deefba9f0b49b0c931652dac505e8faabf34ef429b182ed895b5d5a895f8001",
   "releaseNotes": [
-    "Activación por palabra DRIVE con escucha silenciosa mediante Vosk offline en español",
-    "El interruptor Asistente de voz en Ajustes controla el inicio y la detención del servicio de micrófono",
-    "Servicio de micrófono en primer plano con notificación silenciosa y permisos Android correspondientes",
-    "Pendiente validar en uso real la continuidad de escucha, consumo y compatibilidad según versión de Android"
+    "Corrección del ciclo de vida de MediaPipe al cambiar de DRIVE a POI, SISTEMAS y otras pestañas",
+    "El analizador de cámara deja de aceptar fotogramas antes de cerrar los detectores nativos",
+    "La liberación de MediaPipe se ejecuta en la cola de análisis después de procesar los fotogramas pendientes",
+    "Se conserva la firma estable, la detección vial y la arquitectura ARM64/ARM32"
   ]
 }
