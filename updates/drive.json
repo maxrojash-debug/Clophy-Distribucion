@@ -1,15 +1,15 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.59.0",
-  "versionCode": 59,
+  "version": "0.60.0",
+  "versionCode": 60,
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.59.0/CLOPHY-Drive-Beta-59.apk",
-  "sha256": "29c1d4a8ad03b155c8ad6f1c3150c117e7e4a810505d7830229d75cbaa11d0bb",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.60.0/CLOPHY-Drive-Beta-60.apk",
+  "sha256": "e0c363238dc2030b2de639b2bd31d5740e924e4c7af4d7bb873c5c263e61806c",
   "releaseNotes": [
-    "Filtro óptico de semáforos nocturnos activado únicamente cuando el botón NOCHE ON está encendido",
-    "Mayor umbral de confianza nocturno y validación de carcasa vertical y distribución de luz para rechazar alumbrado público y luces aisladas",
-    "Confirmación de cinco detecciones consecutivas y menor persistencia de cajas perdidas durante el modo nocturno",
-    "El perfil diurno, selectores viales y demás detectores conservan su comportamiento de Beta 57"
+    "Mayor sensibilidad nocturna para recuperar semáforos reales a distancia, manteniendo validación geométrica para reducir falsas detecciones",
+    "Filtro nocturno menos restrictivo para semáforos con una sola luz visible",
+    "Mayor tolerancia a interrupciones breves de GPS sin reiniciar la distancia acumulada",
+    "Optimización segura de dependencias de depuración; no se eliminan funciones ni modelos de visión"
   ]
 }
