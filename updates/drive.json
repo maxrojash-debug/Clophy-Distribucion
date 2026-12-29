@@ -7,11 +7,9 @@
   "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.57.0/CLOPHY-Drive-Beta-57.apk",
   "sha256": "23b82778e2aa3970d5fdeb2333e7d66c69c62778a5c80afd15d370eb8c78815d",
   "releaseNotes": [
-    "Incluye el procesamiento nocturno de Beta 54: reducción de ruido y control de altas luces en primer plano y segundo plano",
-    "Seguimiento temporal de señales ALTO y semáforos para tolerar pérdidas breves de detección",
-    "Reconocimiento OCR de ALTO con ventana de confirmación ampliada y alerta de detención e intersección",
-    "Umbrales conservadores del detector especializado para reducir falsos positivos de semáforos y señales",
-    "Reconocimiento de luz roja, amarilla o verde cuando la imagen ofrece evidencia suficiente",
-    "Alertas de semáforo confirmadas con mayor rigor para evitar confusiones con luces y señales"
+    "Selector de detección vial en AJUSTES con interruptores individuales y preferencias persistentes",
+    "Los controles de vehículos, motocicletas y bicicletas, semáforos, ALTO, otras señales y peatones se aplican al análisis en primer plano y segundo plano",
+    "El reconocimiento OCR respeta la activación individual de ALTO y otras señales",
+    "Conserva los ajustes de percepción y visión nocturna heredados de Beta 56"
   ]
 }
