@@ -1,16 +1,16 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.53.0",
-  "versionCode": 53,
+  "version": "0.54.0",
+  "versionCode": 54,
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.53.0/CLOPHY-Drive-Beta-53.apk",
-  "sha256": "48ce34f8214827a654416ff253ec3870d2db91fd0d0cd63f8c94bf16e9d63ec1",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.54.0/CLOPHY-Drive-Beta-54.apk",
+  "sha256": "9ad93c2c717afa9444fce509962735f397bbacc8be6230a9d6617d0efc52cd0a",
   "releaseNotes": [
-    "Mayor sensibilidad de detección de semáforos para intentar anticipar su reconocimiento a mayor distancia; los 25 metros deben validarse en carretera",
-    "Alerta por voz: Semáforo detectado. Precaución",
-    "Filtrado geométrico para reducir falsos positivos de rótulos y vallas luminosas",
-    "Reconocimiento de colores rojo, amarillo y verde con avisos preventivos por estado",
-    "Se conserva el detector de señales ALTO y se limita el alcance de cambios a señales y semáforos"
+    "Modo nocturno: exposición del sensor reducida para controlar el deslumbramiento de faros y semáforos",
+    "Nuevo filtrado espacial sensible a bordes para reducir ruido sin difuminar contornos",
+    "Compresión de altas luces para reducir halos y destellos manteniendo el color de las luces",
+    "El procesamiento nocturno se aplica tanto al análisis en primer plano como al servicio de cámara en segundo plano",
+    "El perfil diurno y los motores de detección no se modifican"
   ]
 }
