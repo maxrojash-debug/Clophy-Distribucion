@@ -5,7 +5,7 @@
   "versionCode": 70,
   "releaseDate": "2026-12-29",
   "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.70.0/CLOPHY-Drive-Beta-70.apk",
-  "sha256": "1b910010b637173e364c463694c311738e210eac8a18dc5ef97daa415d83c32e",
+  "sha256": "72e57d9acc0002af39f5d5ac87878c922999d2acb72dd6090aa7d3f2367fa56b",
   "releaseNotes": [
     "Activación por palabra DRIVE con escucha silenciosa mediante Vosk offline en español",
     "El interruptor Asistente de voz en Ajustes controla el inicio y la detención del servicio de micrófono",
