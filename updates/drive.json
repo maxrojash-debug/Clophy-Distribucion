@@ -5,7 +5,7 @@
   "versionCode": 71,
   "releaseDate": "2026-12-29",
   "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.71.0/CLOPHY-Drive-Beta-71.apk",
-  "sha256": "1179d9fe2347ac0c4c3f4590991d0ad068a106f97e51c8bf4dbbb924b6389681",
+  "sha256": "5c074306fe2a75ad9ff50e98ec3cc4addf5dcafd7cf0b2b126598cbf9722ea77",
   "releaseNotes": [
     "Corrección del ciclo de vida de MediaPipe al cambiar de DRIVE a POI, SISTEMAS y otras pestañas",
     "El analizador de cámara deja de aceptar fotogramas antes de cerrar los detectores nativos",
