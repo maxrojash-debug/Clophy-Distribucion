@@ -1,15 +1,15 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.66.0",
-  "versionCode": 66,
+  "version": "0.67.0",
+  "versionCode": 67,
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.66.0/CLOPHY-Drive-Beta-66.apk",
-  "sha256": "a13e490a1719022118adbeb527932f8274f64308ab4390802a95f141d8e6eb36",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.67.0/CLOPHY-Drive-Beta-67.apk",
+  "sha256": "1e865cdf67af6eea61f9d6406236c09c0a94955ecf650e0163888e1ac946ddb1",
   "releaseNotes": [
     "TRIP reorganizado como centro de información y estadísticas del vehículo",
-    "Búsqueda POI por categorías y texto libre con variantes de consulta",
-    "Filtros de distancia de 5, 10, 20 y 50 km y ordenamiento por proximidad o nombre",
-    "Se conservan favoritos, detalles y navegación externa"
+    "Odómetro y distancia de sesión TRIP comparten incrementos GPS aceptados por DRIVE",
+    "Se conserva filtrado GPS para rechazar saltos, ruido y posiciones imprecisas",
+    "TRIP mantiene estadísticas, velocidad y duración usando los mismos puntos GPS validados"
   ]
 }
