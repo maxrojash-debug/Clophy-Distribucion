@@ -1,12 +1,52 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071923"><title>CLOPHY Distribución</title>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071923"><title>CLOPHY DRIVE · Instalación oficial</title>
 <style>
-:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#edf7fa;background:#071923}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#145064,transparent 55%),#071923}main{max-width:760px;margin:auto;padding:54px 22px 40px}.brand{text-align:center;margin-bottom:34px}.mark{width:66px;height:66px;margin:0 auto 16px;border:1px solid #3c8791;border-radius:20px;display:grid;place-items:center;color:#5ce0cf;font-size:30px;font-weight:800}.eyebrow{color:#6bdccb;letter-spacing:.18em;font-size:12px;font-weight:700}.brand h1{font-size:clamp(30px,7vw,44px);margin:8px 0}.brand p,.muted{color:#a9c0c9;line-height:1.6}.card{background:#102a36;border:1px solid #24505c;border-radius:22px;padding:24px;margin:18px 0}.tag{display:inline-block;background:#243f48;color:#b7d4d9;border-radius:99px;padding:5px 10px;font-size:12px}.card h2{margin:14px 0 5px;font-size:25px}.download{display:block;text-align:center;margin-top:22px;padding:15px;border-radius:13px;background:#1aa995;color:#041c20;text-decoration:none;font-weight:800}.download.disabled{background:#29434b;color:#a9c0c9;pointer-events:none}.section{margin-top:28px}.foot{text-align:center;color:#78949e;font-size:12px;margin-top:36px}
-</style></head><body><main>
-<header class="brand"><div class="mark">C</div><div class="eyebrow">CENTRO OFICIAL DE DESCARGAS</div><h1>CLOPHY DISTRIBUCIÓN</h1><p>Aplicaciones, versiones y actualizaciones oficiales.</p></header>
-<section class="card"><span class="tag" id="status">ANDROID · CONSULTANDO VERSIÓN</span><h2>CLOPHY DRIVE</h2><p class="muted" id="version">Consultando la versión disponible…</p><a class="download disabled" id="download" href="#" aria-disabled="true">CONSULTANDO DESCARGA…</a></section>
-<section class="section"><h3>¿Cómo instalar?</h3><p class="muted">Descargá el APK, abrilo en tu teléfono Android y seguí las instrucciones del sistema. Si ya tenés CLOPHY DRIVE, Android verificará la firma antes de actualizar.</p></section>
-<section class="section"><h3>Actualizaciones</h3><p class="muted">Esta página muestra la versión publicada más reciente. Las actualizaciones automáticas desde la aplicación se habilitarán cuando el comprobador de versiones esté integrado y validado.</p></section>
-<footer class="foot">CLOPHY · Distribución oficial · Descargá únicamente archivos publicados aquí.</footer></main>
-<script>fetch('./updates/drive.json?v=49.1').then(r=>{if(!r.ok)throw Error();return r.json()}).then(v=>{if(v.available&&v.downloadUrl){document.getElementById('version').textContent='Versión disponible: '+v.version+(v.releaseDate?' · '+v.releaseDate:'');document.getElementById('status').textContent='ANDROID · VERSIÓN DISPONIBLE';let a=document.getElementById('download');a.href=v.downloadUrl;a.textContent='DESCARGAR CLOPHY DRIVE';a.classList.remove('disabled');a.removeAttribute('aria-disabled')}else{document.getElementById('version').textContent='Todavía no hay una versión disponible.';document.getElementById('status').textContent='ANDROID · SIN VERSIÓN'}}).catch(()=>{document.getElementById('version').textContent='No se pudo consultar la versión. Actualizá la página e intentá de nuevo.';document.getElementById('status').textContent='ANDROID · ERROR DE CONSULTA'});</script>
-</body></html>
+:root{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#effbff;background:#06151e}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -18%,#176079 0,transparent 54%),linear-gradient(160deg,#06151e,#0a202b 65%,#071720)}
+main{width:min(100% - 32px,620px);margin:auto;padding:34px 0 28px}
+header{text-align:center;padding:10px 0 26px}.logo{width:72px;height:72px;margin:auto auto 15px;border-radius:23px;display:grid;place-items:center;background:linear-gradient(145deg,#143c49,#0a2530);border:1px solid #398d94;box-shadow:0 12px 40px #0006;color:#65ead7;font-weight:900;font-size:36px;letter-spacing:-3px}.eyebrow{font-size:11px;letter-spacing:.22em;font-weight:800;color:#6ce2d1}.brand{font-size:clamp(29px,8vw,42px);letter-spacing:-.05em;margin:8px 0 5px}.sub{color:#a8c1ca;margin:0;font-size:14px}
+.panel{background:linear-gradient(145deg,#102d39,#0c2430);border:1px solid #28515e;border-radius:25px;padding:22px;box-shadow:0 18px 55px #0003}.topline{display:flex;justify-content:space-between;align-items:center;gap:10px}.pill{font-size:10px;letter-spacing:.1em;font-weight:800;color:#68e6d3;background:#153d43;border:1px solid #286c69;border-radius:99px;padding:7px 10px}.version{font-size:11px;color:#a8c1ca}.app{display:flex;align-items:center;gap:14px;margin:23px 0 16px}.appicon{width:54px;height:54px;flex:none;border-radius:17px;background:#0b1b24;border:1px solid #32616b;display:grid;place-items:center;color:#63e5d2;font-size:25px;font-weight:900}.app h2{margin:0 0 4px;font-size:23px}.app p{margin:0;color:#a8c1ca;font-size:13px}.desc{color:#bdd0d6;font-size:13px;line-height:1.6;margin:0 0 18px}
+button{width:100%;border:0;border-radius:15px;padding:17px 14px;background:linear-gradient(100deg,#5be2cb,#21b6a5);color:#042329;font-weight:900;font-size:15px;letter-spacing:.035em;box-shadow:0 8px 25px #19b7a544;cursor:pointer}button:disabled{opacity:.7;cursor:wait}
+#progress{display:none;margin-top:17px;padding:14px;border-radius:14px;background:#0a202a;border:1px solid #24515c}#progress.show{display:block}.progresshead{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:#d9eff1}.track{height:7px;background:#24434d;border-radius:10px;overflow:hidden;margin:12px 0 8px}.bar{height:100%;width:35%;border-radius:10px;background:#58e1ce;animation:move 1.15s ease-in-out infinite alternate}@keyframes move{from{transform:translateX(-65%)}to{transform:translateX(235%)}}.hint{font-size:11px;color:#9db8c0;line-height:1.5}
+.steps{margin:22px 2px 0}.steps h3{font-size:16px;margin:0 0 13px}.step{display:flex;gap:12px;margin:12px 0;color:#b6cbd1;font-size:13px;line-height:1.5}.num{width:25px;height:25px;flex:none;border-radius:9px;background:#153a45;color:#6ce2d1;display:grid;place-items:center;font-weight:800;font-size:12px}.notice{font-size:11px;line-height:1.55;color:#8faab3;border-top:1px solid #1b3944;padding-top:15px;margin-top:19px}.foot{text-align:center;color:#6e8c96;font-size:11px;margin:24px 0 8px}
+</style></head>
+<body><main>
+<header><div class="logo">C</div><div class="eyebrow">INSTALADOR OFICIAL</div><h1 class="brand">CLOPHY DRIVE</h1><p class="sub">Tu copiloto inteligente de carretera.</p></header>
+<section class="panel">
+<div class="topline"><span class="pill" id="state">ANDROID · COMPROBANDO</span><span class="version" id="date">Canal oficial</span></div>
+<div class="app"><div class="appicon">C</div><div><h2>Instalar CLOPHY DRIVE</h2><p id="version">Consultando versión disponible…</p></div></div>
+<p class="desc">Descargá la versión oficial para Android. Al terminar, abrí el archivo y seguí los pasos que muestra tu teléfono.</p>
+<button id="install" disabled>PREPARANDO INSTALACIÓN…</button>
+<div id="progress"><div class="progresshead"><strong id="progressTitle">Preparando descarga…</strong><span id="progressPct"> </span></div><div class="track"><div class="bar"></div></div><div class="hint" id="progressHint">El navegador abrirá la descarga oficial de CLOPHY DRIVE.</div></div>
+<div class="notice">Android y Chrome pueden mostrar una advertencia al descargar archivos APK externos a Play Store. Esa confirmación pertenece al sistema y no se puede sustituir desde esta página.</div>
+</section>
+<section class="steps"><h3>Después de descargar</h3>
+<div class="step"><span class="num">1</span><span>Esperá a que Chrome termine la descarga del archivo APK.</span></div>
+<div class="step"><span class="num">2</span><span>Seleccioná el archivo <b>CLOPHY-Drive-Beta</b> en las descargas.</span></div>
+<div class="step"><span class="num">3</span><span>Confirmá la instalación o actualización en Android.</span></div>
+</section>
+<footer class="foot">CLOPHY · Distribución oficial · Descargá únicamente desde este portal.</footer>
+</main>
+<script>
+let downloadUrl="";
+const button=document.getElementById("install"),box=document.getElementById("progress");
+fetch("./updates/drive.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("manifest");return r.json()}).then(v=>{
+ if(!v.available||!v.downloadUrl)throw Error("unavailable");
+ downloadUrl=v.downloadUrl;
+ document.getElementById("state").textContent="VERSIÓN DISPONIBLE";
+ document.getElementById("version").textContent="Beta "+String(v.version).replace(/^0\./,"")+" · Versión "+v.version;
+ document.getElementById("date").textContent=v.releaseDate||"Actualizada";
+ button.disabled=false;button.textContent="DESCARGAR E INSTALAR";
+}).catch(()=>{document.getElementById("state").textContent="NO DISPONIBLE";document.getElementById("version").textContent="No se pudo consultar la versión. Revisá tu conexión e intentá de nuevo.";button.textContent="REINTENTAR";button.disabled=false;button.onclick=()=>location.reload()});
+button.addEventListener("click",()=>{
+ if(!downloadUrl)return;
+ button.disabled=true;button.textContent="ABRIENDO DESCARGA…";box.classList.add("show");
+ document.getElementById("progressTitle").textContent="Iniciando descarga oficial";
+ document.getElementById("progressHint").textContent="Chrome continuará la descarga en su gestor. El progreso real se muestra allí.";
+ const link=document.createElement("a");link.href=downloadUrl;link.rel="noopener";link.download="CLOPHY-Drive.apk";document.body.appendChild(link);link.click();link.remove();
+ setTimeout(()=>{button.disabled=false;button.textContent="VOLVER A DESCARGAR";document.getElementById("progressTitle").textContent="Descarga transferida al navegador";document.getElementById("progressHint").textContent="Revisá las descargas de Chrome para ver el porcentaje y abrir el APK cuando termine.";},1200);
+});
+</script></body></html>
