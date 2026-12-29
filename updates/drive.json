@@ -7,10 +7,10 @@
   "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.53.0/CLOPHY-Drive-Beta-53.apk",
   "sha256": "48ce34f8214827a654416ff253ec3870d2db91fd0d0cd63f8c94bf16e9d63ec1",
   "releaseNotes": [
-    "Odómetro persistente ante cortes GPS y recuperación segura del anclaje de distancia",
-    "Respuesta más rápida del velocímetro al confirmar detención",
-    "Recuperación GPS sin borrar el acumulado de kilómetros",
-    "Menos repeticiones de alertas del mismo vehículo y semáforo",
-    "OCR de señales con muestreo más frecuente para intentar anticipar ALTO; precisión depende de la visibilidad"
+    "Mayor sensibilidad de detección de semáforos para intentar anticipar su reconocimiento a mayor distancia; los 25 metros deben validarse en carretera",
+    "Alerta por voz: Semáforo detectado. Precaución",
+    "Filtrado geométrico para reducir falsos positivos de rótulos y vallas luminosas",
+    "Reconocimiento de colores rojo, amarillo y verde con avisos preventivos por estado",
+    "Se conserva el detector de señales ALTO y se limita el alcance de cambios a señales y semáforos"
   ]
 }
