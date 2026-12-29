@@ -1,15 +1,15 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.64.0",
-  "versionCode": 64,
+  "version": "0.66.0",
+  "versionCode": 66,
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.64.0/CLOPHY-Drive-Beta-64.apk",
-  "sha256": "76c5a49737310e3da5a5c06c17bdbca67454396bfaff6f9f41af0940de15b391",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.66.0/CLOPHY-Drive-Beta-66.apk",
+  "sha256": "a13e490a1719022118adbeb527932f8274f64308ab4390802a95f141d8e6eb36",
   "releaseNotes": [
-    "Agrega la quinta sección SISTEMAS conservando el diseño de navegación de cabina",
-    "Panel de percepción con seis fichas animadas y acabado biselado",
-    "Vistas individuales con configuración, estado y diagnóstico transparente",
-    "Servicios generales muestran disponibilidad sin inventar telemetría"
+    "TRIP reorganizado como centro de información y estadísticas del vehículo",
+    "Búsqueda POI por categorías y texto libre con variantes de consulta",
+    "Filtros de distancia de 5, 10, 20 y 50 km y ordenamiento por proximidad o nombre",
+    "Se conservan favoritos, detalles y navegación externa"
   ]
 }
