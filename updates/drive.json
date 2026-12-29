@@ -1,15 +1,15 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.72.0",
-  "versionCode": 72,
+  "version": "0.71.0",
+  "versionCode": 71,
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.72.0/CLOPHY-Drive-Beta-72.apk",
-  "sha256": "5c074306fe2a75ad9ff50e98ec3cc4addf5dcafd7cf0b2b126598cbf9722ea77",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.71.0/CLOPHY-Drive-Beta-71.apk",
+  "sha256": "1179d9fe2347ac0c4c3f4590991d0ad068a106f97e51c8bf4dbbb924b6389681",
   "releaseNotes": [
-    "Vista previa real de CameraX en el Laboratorio de Cámara para calibrar con imagen en vivo",
-    "Se conecta PreviewView al controlador CameraX junto al análisis de imagen procesada",
-    "Se muestra la versión real del APK en el indicador inferior del cockpit",
+    "Corrección del ciclo de vida de MediaPipe al cambiar de DRIVE a POI, SISTEMAS y otras pestañas",
+    "El analizador de cámara deja de aceptar fotogramas antes de cerrar los detectores nativos",
+    "La liberación de MediaPipe se ejecuta en la cola de análisis después de procesar los fotogramas pendientes",
     "Se conserva la firma estable, la detección vial y la arquitectura ARM64/ARM32"
   ]
 }
