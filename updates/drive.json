@@ -7,10 +7,9 @@
   "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.52.0/CLOPHY-Drive-Beta-52.apk",
   "sha256": "a986e5ae7628c4fe6d97d567682ca20910486c40f9fd8ce1ab4690fb470e66fd",
   "releaseNotes": [
-    "Odómetro persistente ante cortes GPS y recuperación segura del anclaje de distancia",
-    "Respuesta más rápida del velocímetro al confirmar detención",
-    "Recuperación GPS sin borrar el acumulado de kilómetros",
-    "Menos repeticiones de alertas del mismo vehículo y semáforo",
-    "OCR de señales con muestreo más frecuente para intentar anticipar ALTO; precisión depende de la visibilidad"
+    "Perfil nocturno de análisis con resolución ajustada para priorizar fluidez.",
+    "Compensación de exposición nocturna positiva moderada.",
+    "Perfil diurno conserva el análisis de mayor detalle.",
+    "Cambios experimentales pendientes de validación en condiciones reales."
   ]
 }
