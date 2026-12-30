@@ -1,13 +1,13 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.77.0",
-  "versionCode": 77,
+  "version": "0.78.0",
+  "versionCode": 78,
   "releaseDate": "2026-12-30",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.77.0/CLOPHY-Drive-Beta-77.apk",
-  "sha256": "36186dad513711dde5c862f3a3ba5b3974beb4044ea56f6e74b97b126f7d0974",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.78.0/CLOPHY-Drive-Beta-78.apk",
+  "sha256": "8a6be7b6b7a0e0f41a5f198cd6812174ae10fe2f906a76022414df92862e7a6a",
   "releaseNotes": [
-    "Beta 77: avisos GPS de semáforos en todos los perfiles, ajuste de detección visual nocturna y confirmación ALTO más temprana",
-    "Semáforo GPS: «Semáforo adelante, precaución» en perfiles diurno, nocturno y automático; ajuste conservador de geometría nocturna; confirmación ALTO adelantada"
+    "Beta 78: locuciones viales breves; se elimina «cartografiado» de los avisos geográficos y se simplifican los avisos ALTO detectados por cámara",
+    "Avisos de elementos viales: nombre del elemento + «adelante, precaución»; ALTO visual: «ALTO adelante, precaución»"
   ]
 }
