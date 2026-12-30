@@ -1,13 +1,13 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.87.0",
-  "versionCode": 87,
+  "version": "0.88.0",
+  "versionCode": 88,
   "releaseDate": "2026-12-30",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.87.0/CLOPHY-Drive-Beta-87.apk",
-  "sha256": "557815cb6fdac7ea54e8d97aa3a54e51233f7991c76c75f95853ad62aa11f8d7",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.88.0/CLOPHY-Drive-Beta-88.apk",
+  "sha256": "86a15c9240b7191e14b79ced0a933cc8c06c3c146de19a61bda3b6f615d7ed67",
   "releaseNotes": [
-    "Beta 87: CLOPHY importa el modelo español descargado por Moonshine Model Lab mediante acceso compartido de solo lectura.",
+    "Beta 88: botón y comando de voz REPORTAR ERROR para excluir localmente alertas cartográficas incorrectas.",
     "Incluye Moonshine Model Lab 1.1 actualizado; instalar esta actualización del laboratorio para habilitar la importación.",
     "Diagnóstico de carga del motor y captura del micrófono."
   ]
