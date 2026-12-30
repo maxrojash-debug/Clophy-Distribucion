@@ -1,13 +1,13 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.82.0",
-  "versionCode": 82,
+  "version": "0.83.0",
+  "versionCode": 83,
   "releaseDate": "2026-12-30",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.82.0/CLOPHY-Drive-Beta-82.apk",
-  "sha256": "5b6da7014e6021004e6a59245862dde56b14d865f54e597ad088ed2a772c7616",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.83.0/CLOPHY-Drive-Beta-83.apk",
+  "sha256": "36c00a355159a74fa57b40fca98b3cce8ae1277e2b5767ff576d99722c5e3adf",
   "releaseNotes": [
-    "Beta 82: wake word ASISTENTE, escucha de comandos corregida y cartografía vial local",
-    "Tres observaciones separadas validan cada punto; los registros se almacenan localmente. El asistente espera ASISTENTE y deja un intervalo para la confirmación hablada antes de capturar el comando."
+    "Beta 83: nuevo motor Moonshine Voice, escucha continua local y comandos activados por ASISTENTE",
+    "Motor de voz local multilingüe, configurado inicialmente en español. El asistente escucha en silencio y solo ejecuta órdenes precedidas por ASISTENTE."
   ]
 }
