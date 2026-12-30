@@ -1,13 +1,13 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.78.0",
-  "versionCode": 78,
+  "version": "0.80.0",
+  "versionCode": 80,
   "releaseDate": "2026-12-30",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.78.0/CLOPHY-Drive-Beta-78.apk",
-  "sha256": "537e96d3e1adbc51a0bb4a4e5e6d0facea27a3253115a15e56074564648984e1",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.80.0/CLOPHY-Drive-Beta-80.apk",
+  "sha256": "abd48ad085c1d97e61ebd424a79882fb06bc410c3279c6c15ffe62455575eb5f",
   "releaseNotes": [
-    "Beta 78: locuciones viales breves; se elimina «cartografiado» de los avisos geográficos y se simplifican los avisos ALTO detectados por cámara",
-    "Avisos de elementos viales: nombre del elemento + «adelante, precaución»; ALTO visual: «ALTO adelante, precaución»"
+    "Beta 80: control de señales horizontales conectado al motor existente",
+    "Se conserva la configuración de detección de los demás motores."
   ]
 }
