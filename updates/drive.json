@@ -1,13 +1,13 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.74.0",
-  "versionCode": 74,
+  "version": "0.75.0",
+  "versionCode": 75,
   "releaseDate": "2026-12-30",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.74.0/CLOPHY-Drive-Beta-74.apk",
-  "sha256": "62d5e833a19126c0fe9e8ab6b90943114e3fb02ce85320833a334f8abc53773e",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.75.0/CLOPHY-Drive-Beta-75.apk",
+  "sha256": "03cfe767f18e7bd522a50936e4972a4604d424d2231eb87c246b4c113c7772d1",
   "releaseNotes": [
-    "Beta 74: validación de percepción diurna",
-    "Se conservan la firma estable, el identificador de paquete y la compatibilidad de instalación"
+    "Beta 75: validación de percepción diurna",
+    "Laboratorio de cámara con controles de imagen y perfiles diurno/nocturno"
   ]
 }
