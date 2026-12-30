@@ -5,7 +5,7 @@
   "versionCode": 78,
   "releaseDate": "2026-12-30",
   "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.78.0/CLOPHY-Drive-Beta-78.apk",
-  "sha256": "8a6be7b6b7a0e0f41a5f198cd6812174ae10fe2f906a76022414df92862e7a6a",
+  "sha256": "537e96d3e1adbc51a0bb4a4e5e6d0facea27a3253115a15e56074564648984e1",
   "releaseNotes": [
     "Beta 78: locuciones viales breves; se elimina «cartografiado» de los avisos geográficos y se simplifican los avisos ALTO detectados por cámara",
     "Avisos de elementos viales: nombre del elemento + «adelante, precaución»; ALTO visual: «ALTO adelante, precaución»"
