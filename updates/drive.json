@@ -5,7 +5,7 @@
   "versionCode": 87,
   "releaseDate": "2026-12-30",
   "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.87.0/CLOPHY-Drive-Beta-87.apk",
-  "sha256": "c28905d0f52f1605677dcd111a301f31170e47e539f79a82cac158548386e68d",
+  "sha256": "557815cb6fdac7ea54e8d97aa3a54e51233f7991c76c75f95853ad62aa11f8d7",
   "releaseNotes": [
     "Beta 87: CLOPHY importa el modelo español descargado por Moonshine Model Lab mediante acceso compartido de solo lectura.",
     "Incluye Moonshine Model Lab 1.1 actualizado; instalar esta actualización del laboratorio para habilitar la importación.",
