@@ -1,15 +1,13 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.73.0",
-  "versionCode": 73,
-  "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.73.0/CLOPHY-Drive-Beta-73.apk",
-  "sha256": "4ac5ead95694a5787ed50d719047774647ab510243a44ee9f21a37c0f61846e4",
+  "version": "0.74.0",
+  "versionCode": 74,
+  "releaseDate": "2026-12-30",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.74.0/CLOPHY-Drive-Beta-74.apk",
+  "sha256": "62d5e833a19126c0fe9e8ab6b90943114e3fb02ce85320833a334f8abc53773e",
   "releaseNotes": [
-    "Seguimiento de movimiento mejorado y menor persistencia de recuadros fantasma",
-    "Confirmación de semáforos basada en geometría y color de luz para reducir falsos positivos",
-    "Lectura OCR separada de ALTO pintado en la calzada, con control independiente",
-    "Se conservan los sistemas existentes, la firma estable y compatibilidad ARM64/ARM32"
+    "Beta 74: validación de percepción diurna",
+    "Se conservan la firma estable, el identificador de paquete y la compatibilidad de instalación"
   ]
 }
