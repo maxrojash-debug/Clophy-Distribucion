@@ -5,7 +5,7 @@
   "versionCode": 81,
   "releaseDate": "2026-12-30",
   "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.81.0/CLOPHY-Drive-Beta-81.apk",
-  "sha256": "08c57eef78e2f73d1daa37129f8dc40644c688bd83f8b82f49587e114b333394",
+  "sha256": "436cfd8a69d62eb21602f6d1e4a6fee472cbbccce24c803cfa4aa5a85cdc9f25",
   "releaseNotes": [
     "Beta 81: registro local automático de semáforos y señales de ALTO con cámara y GPS",
     "Tres observaciones separadas validan cada punto; los registros se almacenan localmente."
