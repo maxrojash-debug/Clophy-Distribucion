@@ -5,7 +5,7 @@
   "versionCode": 77,
   "releaseDate": "2026-12-30",
   "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.77.0/CLOPHY-Drive-Beta-77.apk",
-  "sha256": "d477d6b8747c5b5ab4ea74524b2f194febeed2a75918c974c03c943c8bb16547",
+  "sha256": "36186dad513711dde5c862f3a3ba5b3974beb4044ea56f6e74b97b126f7d0974",
   "releaseNotes": [
     "Beta 77: avisos GPS de semáforos en todos los perfiles, ajuste de detección visual nocturna y confirmación ALTO más temprana",
     "Semáforo GPS: «Semáforo adelante, precaución» en perfiles diurno, nocturno y automático; ajuste conservador de geometría nocturna; confirmación ALTO adelantada"
