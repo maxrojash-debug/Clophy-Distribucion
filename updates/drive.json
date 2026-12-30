@@ -1,13 +1,13 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.76.0",
-  "versionCode": 76,
+  "version": "0.77.0",
+  "versionCode": 77,
   "releaseDate": "2026-12-30",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.76.0/CLOPHY-Drive-Beta-76.apk",
-  "sha256": "143e72cf76bad79dea638537c92de8f1caa78dece98af5190135d12d6b4bfca2",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.77.0/CLOPHY-Drive-Beta-77.apk",
+  "sha256": "d477d6b8747c5b5ab4ea74524b2f194febeed2a75918c974c03c943c8bb16547",
   "releaseNotes": [
-    "Beta 76: perfiles de voz configurables y detección nocturna de semáforos",
-    "Voces en español configurables; refuerzo de análisis nocturno de semáforos"
+    "Beta 77: avisos GPS de semáforos en todos los perfiles, ajuste de detección visual nocturna y confirmación ALTO más temprana",
+    "Semáforo GPS: «Semáforo adelante, precaución» en perfiles diurno, nocturno y automático; ajuste conservador de geometría nocturna; confirmación ALTO adelantada"
   ]
 }
