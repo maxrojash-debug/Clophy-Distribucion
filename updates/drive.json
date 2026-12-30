@@ -1,13 +1,13 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.80.0",
-  "versionCode": 80,
+  "version": "0.81.0",
+  "versionCode": 81,
   "releaseDate": "2026-12-30",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.80.0/CLOPHY-Drive-Beta-80.apk",
-  "sha256": "abd48ad085c1d97e61ebd424a79882fb06bc410c3279c6c15ffe62455575eb5f",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.81.0/CLOPHY-Drive-Beta-81.apk",
+  "sha256": "08c57eef78e2f73d1daa37129f8dc40644c688bd83f8b82f49587e114b333394",
   "releaseNotes": [
-    "Beta 80: control de señales horizontales conectado al motor existente",
-    "Se conserva la configuración de detección de los demás motores."
+    "Beta 81: registro local automático de semáforos y señales de ALTO con cámara y GPS",
+    "Tres observaciones separadas validan cada punto; los registros se almacenan localmente."
   ]
 }
