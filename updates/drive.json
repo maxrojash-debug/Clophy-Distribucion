@@ -1,13 +1,17 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.78.0",
-  "versionCode": 78,
+  "version": "0.75.0",
+  "versionCode": 75,
   "releaseDate": "2026-12-30",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.78.0/CLOPHY-Drive-Beta-78.apk",
-  "sha256": "537e96d3e1adbc51a0bb4a4e5e6d0facea27a3253115a15e56074564648984e1",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.75.0/CLOPHY-Drive-Beta-75.apk",
+  "sha256": "1c08de9c54139bfd74a69ac1fac7f8c4aa5f9b10580e2b45fc75e0f477dd548a",
   "releaseNotes": [
-    "Beta 78: locuciones viales breves; se elimina «cartografiado» de los avisos geográficos y se simplifican los avisos ALTO detectados por cámara",
-    "Avisos de elementos viales: nombre del elemento + «adelante, precaución»; ALTO visual: «ALTO adelante, precaución»"
+    "Filtro cartográfico de aproximación: semáforos y señales ALTO solo se anuncian dentro de 50 m y en el corredor frontal de circulación",
+    "Frase cartográfica de semáforo: Semáforo adelante, precaución.",
+    "La confianza mínima de semáforos ahora se aplica también al detector especializado en primer y segundo plano",
+    "Selector de señales horizontales en Ajustes, conectado al control existente de texto pintado sobre pavimento",
+    "Selección VIAL/CONDUCTOR visible y calibración sobre la cámara seleccionada",
+    "Vista original/procesada y explicación de sugerencias y perfiles en el laboratorio"
   ]
 }
