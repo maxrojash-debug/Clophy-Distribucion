@@ -1,13 +1,13 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.81.0",
-  "versionCode": 81,
+  "version": "0.82.0",
+  "versionCode": 82,
   "releaseDate": "2026-12-30",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.81.0/CLOPHY-Drive-Beta-81.apk",
-  "sha256": "436cfd8a69d62eb21602f6d1e4a6fee472cbbccce24c803cfa4aa5a85cdc9f25",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.82.0/CLOPHY-Drive-Beta-82.apk",
+  "sha256": "5b6da7014e6021004e6a59245862dde56b14d865f54e597ad088ed2a772c7616",
   "releaseNotes": [
-    "Beta 81: registro local automático de semáforos y señales de ALTO con cámara y GPS",
-    "Tres observaciones separadas validan cada punto; los registros se almacenan localmente."
+    "Beta 82: wake word ASISTENTE, escucha de comandos corregida y cartografía vial local",
+    "Tres observaciones separadas validan cada punto; los registros se almacenan localmente. El asistente espera ASISTENTE y deja un intervalo para la confirmación hablada antes de capturar el comando."
   ]
 }
