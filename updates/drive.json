@@ -1,13 +1,13 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.83.0",
-  "versionCode": 83,
+  "version": "0.84.0",
+  "versionCode": 84,
   "releaseDate": "2026-12-30",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.83.0/CLOPHY-Drive-Beta-83.apk",
-  "sha256": "fb5553db24a279aafdb6a7c4da51da4edabf70318e3bb2c39e3863a4374d0185",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.84.0/CLOPHY-Drive-Beta-84.apk",
+  "sha256": "f7f9d4c04df45a9359c161a983f319aab429e64e568146a23e5097dff7a2c348",
   "releaseNotes": [
-    "Beta 83: nuevo motor Moonshine Voice, escucha continua local y comandos activados por ASISTENTE",
+    "Beta 84: nuevo motor Moonshine Voice, escucha continua local y comandos activados por ASISTENTE",
     "Motor de voz local multilingüe, configurado inicialmente en español. El asistente escucha en silencio y solo ejecuta órdenes precedidas por ASISTENTE."
   ]
 }
