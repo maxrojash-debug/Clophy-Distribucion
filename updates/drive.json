@@ -1,13 +1,13 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.90.0",
-  "versionCode": 90,
+  "version": "0.91.0",
+  "versionCode": 91,
   "releaseDate": "2026-12-31",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.90.0/CLOPHY-Drive-Beta-90.apk",
-  "sha256": "7e6669a0c908cc3e1386b06552367c699c80e5aebe8bdb3cce702863ad189ad7",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.91.0/CLOPHY-Drive-Beta-91.apk",
+  "sha256": "8bd852cc58efa13959f3f35009bd8b7911f0b6aa1e4f651ec3245672780ba87e",
   "releaseNotes": [
-    "Beta 90: botón y comando de voz REPORTAR ERROR para excluir localmente alertas cartográficas incorrectas.",
+    "Beta 91: botón y comando de voz REPORTAR ERROR para excluir localmente alertas cartográficas incorrectas.",
     "Incluye Moonshine Model Lab 1.1 actualizado; instalar esta actualización del laboratorio para habilitar la importación.",
     "Diagnóstico de carga del motor y captura del micrófono."
   ]
