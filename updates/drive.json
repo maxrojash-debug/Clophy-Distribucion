@@ -1,14 +1,14 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.91.0",
-  "versionCode": 91,
-  "releaseDate": "2026-12-31",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.91.0/CLOPHY-Drive-Beta-91.apk",
-  "sha256": "8bd852cc58efa13959f3f35009bd8b7911f0b6aa1e4f651ec3245672780ba87e",
+  "version": "0.92.0",
+  "versionCode": 92,
+  "releaseDate": "2027-01-01",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.92.0/CLOPHY-Drive-Beta-92.apk",
+  "sha256": "9ecb4b8f95b4bc6251e76c89d195c2434a91851178bb6bf34d51be8702cc5cbb",
   "releaseNotes": [
-    "Beta 91: botón y comando de voz REPORTAR ERROR para excluir localmente alertas cartográficas incorrectas.",
-    "Incluye Moonshine Model Lab 1.1 actualizado; instalar esta actualización del laboratorio para habilitar la importación.",
-    "Diagnóstico de carga del motor y captura del micrófono."
+    "Beta 92: un solo APK, sin Moonshine Model Lab ni instalador auxiliar.",
+    "Preparación automática del modelo español Moonshine dentro del almacenamiento privado de CLOPHY DRIVE.",
+    "Incluye bibliotecas ARM64 y ARM32; actualización Beta 90 validada en Android 15 ARM64."
   ]
 }
