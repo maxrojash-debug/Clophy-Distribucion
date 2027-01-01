@@ -9,6 +9,6 @@
   "releaseNotes": [
     "Beta 92: un solo APK, sin Moonshine Model Lab ni instalador auxiliar.",
     "Preparación automática del modelo español Moonshine dentro del almacenamiento privado de CLOPHY DRIVE.",
-    "Incluye bibliotecas ARM64 y ARM32; actualización Beta 90 validada en Android 15 ARM64."
+    "Incluye bibliotecas ARM64 y ARM32; se verificaron paquete, firma estable y compatibilidad de versión con Beta 90. No se realizó instalación en dispositivo físico."
   ]
 }
