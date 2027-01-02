@@ -5,7 +5,7 @@
   "versionCode": 95,
   "releaseDate": "2027-01-02",
   "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.95.0/CLOPHY-Drive-Beta-95.apk",
-  "sha256": "e40fcbdb43e371ad9573fa1cee1d9168861c02a45fb87601de316cf81deef6c8",
+  "sha256": "40ca49c49c565721edfb2596b5a58ee7871d6fe260ff1a436cb9ff9ede7be22a",
   "releaseNotes": [
     "Beta 95: selecciona explícitamente la arquitectura BASE, disponible para el modelo español. Corrige la solicitud MEDIUM_STREAMING predeterminada que no existe en el catálogo español.",
     "Se conserva la descarga/caché administrada por MicTranscriber.load(); prueba de ejecución en dispositivo físico pendiente.",
