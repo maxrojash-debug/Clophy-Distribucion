@@ -1,14 +1,14 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.93.0",
-  "versionCode": 93,
+  "version": "0.94.0",
+  "versionCode": 94,
   "releaseDate": "2027-01-02",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.93.0/CLOPHY-Drive-Beta-93.apk",
-  "sha256": "70a329173f8d12124431aa04b0077eebce0f153dd242146e5e0ba68e158c82af",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.94.0/CLOPHY-Drive-Beta-94.apk",
+  "sha256": "8162a4e49682dcb9b98611cf52044e6bfd32cc0a3f05ebbe9ef4bf18043073e8",
   "releaseNotes": [
-    "Beta 93: corrige el flujo de inicialización Android de Moonshine mediante MicTranscriber.load().",
-    "Moonshine administra la resolución de dependencias STT, descarga y caché del modelo español en el almacenamiento de CLOPHY DRIVE.",
+    "Beta 94: selecciona el modelo streaming español recomendado mediante el catálogo de idioma oficial del SDK.",
+    "El SDK administra la resolución de dependencias STT, descarga y caché del modelo español.",
     "Incluye bibliotecas ARM64 y ARM32. La ejecución del asistente en un dispositivo físico aún debe verificarse."
   ]
 }
