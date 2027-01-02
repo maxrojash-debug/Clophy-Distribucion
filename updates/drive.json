@@ -5,7 +5,7 @@
   "versionCode": 93,
   "releaseDate": "2027-01-02",
   "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.93.0/CLOPHY-Drive-Beta-93.apk",
-  "sha256": "0e2d0fcd64692039014eea8ac4a8a6e880df126b15541a91465e25e45d2a373a",
+  "sha256": "e56f66f6f1c39ccbdb821f03f7de705876aa69c8a5da2ccb7573d50dbd2f7553",
   "releaseNotes": [
     "Beta 93: corrige el flujo de inicialización Android de Moonshine mediante MicTranscriber.load().",
     "Moonshine administra la resolución de dependencias STT, descarga y caché del modelo español en el almacenamiento de CLOPHY DRIVE.",
