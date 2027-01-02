@@ -1,13 +1,13 @@
 {
   "app": "CLOPHY DRIVE",
   "available": true,
-  "version": "0.94.0",
-  "versionCode": 94,
+  "version": "0.95.0",
+  "versionCode": 95,
   "releaseDate": "2027-01-02",
-  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.94.0/CLOPHY-Drive-Beta-94.apk",
-  "sha256": "8162a4e49682dcb9b98611cf52044e6bfd32cc0a3f05ebbe9ef4bf18043073e8",
+  "downloadUrl": "https://github.com/maxrojash-debug/Clophy-Distribucion/releases/download/v0.95.0/CLOPHY-Drive-Beta-95.apk",
+  "sha256": "e40fcbdb43e371ad9573fa1cee1d9168861c02a45fb87601de316cf81deef6c8",
   "releaseNotes": [
-    "Beta 94: selecciona el modelo streaming español recomendado mediante el catálogo de idioma oficial del SDK.",
+    "Beta 95: selecciona el modelo streaming español recomendado mediante el catálogo de idioma oficial del SDK.",
     "El SDK administra la resolución de dependencias STT, descarga y caché del modelo español.",
     "Incluye bibliotecas ARM64 y ARM32. La ejecución del asistente en un dispositivo físico aún debe verificarse."
   ]
